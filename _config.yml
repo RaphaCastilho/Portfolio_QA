@@ -1,0 +1,11 @@
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - qa-lab/
+  - src/img/qa-lab-dashboard.png
+  - src/img/qa-lab-dashboard.webp

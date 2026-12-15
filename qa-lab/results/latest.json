@@ -1,0 +1,89 @@
+{
+  "target": "Rapha.QA Portfólio",
+  "status": "passed",
+  "generatedAt": "2026-12-15T02:25:26.477Z",
+  "summary": {
+    "total": 20,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0
+  },
+  "coverage": {
+    "pt-BR": [
+      "Home do Portfolio carrega e mantém as seções principais",
+      "Links de GitHub, LinkedIn e CV continuam acessíveis",
+      "Troca PT-BR/EN-US atualiza conteúdo e arquivo de CV",
+      "Imagens locais carregam corretamente durante o scroll",
+      "Resumo de evidências aparece dentro da Home, ao lado do que ele testa",
+      "Layout fica sem overflow em mobile, tablet e desktop"
+    ],
+    "en-US": [
+      "Portfolio home loads and keeps its main sections",
+      "GitHub, LinkedIn, and CV links stay accessible",
+      "PT-BR/EN-US toggle updates content and the CV file",
+      "Local images load correctly while scrolling",
+      "Evidence summary renders inline, next to what it tests",
+      "Layout stays overflow-free on mobile, tablet, and desktop"
+    ]
+  },
+  "suites": [
+    {
+      "file": "accessibility.spec.js",
+      "title": "accessibility.spec.js",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0
+    },
+    {
+      "file": "automation-evidence.spec.js",
+      "title": "automation-evidence.spec.js",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0
+    },
+    {
+      "file": "i18n.spec.js",
+      "title": "i18n.spec.js",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0
+    },
+    {
+      "file": "portfolio-language-example.spec.js",
+      "title": "portfolio-language-example.spec.js",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0
+    },
+    {
+      "file": "portfolio.spec.js",
+      "title": "portfolio.spec.js",
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0
+    },
+    {
+      "file": "responsive.spec.js",
+      "title": "responsive.spec.js",
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0
+    }
+  ],
+  "links": {
+    "portfolio": "./index.html"
+  }
+}

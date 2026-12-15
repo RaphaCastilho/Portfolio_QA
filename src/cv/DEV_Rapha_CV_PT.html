@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Raphael Castilho Villela - Analista de QA</title>
+<style>
+:root {
+  --ink: #0B1220;
+  --body: #263244;
+  --muted: #667085;
+  --paper: #FFFFFF;
+  --soft: #F7FAFC;
+  --line: #D6E0EA;
+  --blue: #0369A1;
+  --blue-soft: #E0F2FE;
+  --green: #047857;
+  --green-soft: #DFF7EA;
+  --amber: #A16207;
+  --amber-soft: #FEF3C7;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #EEF3F8;
+  color: var(--body);
+  font-family: "Inter", "Aptos", "Segoe UI", system-ui, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--blue); text-decoration: underline; }
+
+.page {
+  width: min(930px, calc(100vw - 28px));
+  margin: 28px auto;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 12px 34px rgba(11, 18, 32, .08);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 248px;
+  gap: 26px;
+  padding: 30px 44px 22px;
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 6px solid var(--blue);
+  border-bottom: 1px solid var(--line);
+}
+
+.kicker {
+  display: inline-flex;
+  width: fit-content;
+  margin-bottom: 12px;
+  padding: 4px 8px;
+  border: 1px solid rgba(125, 211, 252, .55);
+  border-radius: 5px;
+  color: #BAE6FD;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.04;
+  font-weight: 850;
+}
+
+.headline {
+  margin-top: 8px;
+  color: var(--blue);
+  font-size: 15.5px;
+  font-weight: 800;
+}
+
+.micro {
+  margin-top: 10px;
+  color: #475467;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.links {
+  display: grid;
+  gap: 5px;
+  align-content: start;
+  padding: 2px 0 2px 18px;
+  border-left: 1px solid var(--line);
+  color: var(--body);
+  font-size: 11px;
+}
+
+.signal-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.signal {
+  padding: 13px 18px;
+  background: var(--soft);
+}
+
+.signal strong {
+  display: block;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.signal span {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 282px;
+  gap: 24px;
+  padding: 26px 44px 38px;
+}
+
+.section {
+  margin-top: 18px;
+}
+
+.section:first-child { margin-top: 0; }
+
+.content > .section { grid-column: 1 / -1; margin-top: 0; }
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 9px;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 950;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.title::before {
+  content: "";
+  width: 22px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--blue);
+}
+
+.summary {
+  margin: 0;
+  color: var(--body);
+  font-size: 13px;
+  line-height: 1.58;
+}
+
+.qa-stack {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+}
+
+.stack-card {
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--paper);
+  break-inside: avoid;
+}
+
+.stack-card strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--blue);
+  font-size: 12.5px;
+  font-weight: 900;
+}
+
+.stack-card p {
+  margin: 0;
+  color: var(--body);
+  font-size: 11.6px;
+  line-height: 1.38;
+}
+
+.job {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 16px;
+  border-left: 2px solid var(--line);
+  break-inside: avoid;
+}
+
+.job::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 0 4px #E0F2FE;
+}
+
+.job-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 2px;
+}
+
+h2, h3 {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 900;
+}
+
+.job h3 { font-size: 14px; }
+
+.period {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-size: 10.8px;
+  font-weight: 850;
+  white-space: nowrap;
+}
+
+.role {
+  margin: 0 0 6px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+li {
+  margin: 3px 0;
+  color: var(--body);
+  font-size: 12.2px;
+  line-height: 1.36;
+}
+
+.side-panel {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--soft);
+  break-inside: avoid;
+}
+
+.side-panel + .side-panel { margin-top: 12px; }
+
+.side-title {
+  margin-bottom: 9px;
+  color: var(--ink);
+  font-size: 10.5px;
+  font-weight: 950;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper);
+  color: var(--body);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.chip.blue {
+  border-color: #7DD3FC;
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  margin: 0;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 11.4px;
+}
+
+.list li:last-child { border-bottom: 0; }
+
+.muted {
+  display: block;
+  margin-top: 1px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.print-footer {
+  display: none;
+}
+
+@page { size: A4; margin: 0; }
+
+@media print {
+  html { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body { background: #FFFFFF; }
+  .page {
+    width: 100%;
+    min-height: 297mm;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    position: relative;
+  }
+  .hero { grid-template-columns: 1fr 60mm; gap: 7mm; padding: 9mm 10mm 7mm; border-top-width: 2mm; }
+  .kicker { font-size: 7.2px; padding: 2px 5px; margin-bottom: 5px; }
+  h1 { font-size: 26px; }
+  .headline { margin-top: 5px; font-size: 12px; }
+  .micro { margin-top: 6px; font-size: 9px; }
+  .links { padding: 1px 0 1px 5mm; gap: 3px; font-size: 8.1px; }
+  .content { grid-template-columns: 1fr 60mm; gap: 4mm 7mm; padding: 6mm 10mm 4mm; }
+  .signal-bar { grid-template-columns: repeat(4, 1fr); }
+  .signal { padding: 8px 9px; }
+  .signal strong { font-size: 9.3px; }
+  .signal span { font-size: 8.2px; }
+  .qa-stack { gap: 6px; }
+  .stack-card { padding: 7.5px 8px; border-radius: 5px; }
+  .stack-card strong { margin-bottom: 3px; font-size: 9.3px; }
+  .stack-card p { font-size: 8.5px; line-height: 1.35; }
+  .section { margin-top: 12px; }
+  .title { margin-bottom: 6px; font-size: 8.4px; }
+  .title::before { width: 14px; height: 2px; }
+  .summary { font-size: 12px; line-height: 1.5; }
+  .job { padding-left: 12px; margin-bottom: 10px; border-left-width: 1px; }
+  .job::before { left: -4px; width: 7px; height: 7px; box-shadow: 0 0 0 3px #E0F2FE; }
+  .job h3 { font-size: 12.5px; }
+  .period { font-size: 9px; }
+  .role { margin-bottom: 4px; font-size: 10px; }
+  li { margin: 2px 0; font-size: 12px; line-height: 1.36; }
+  .side-panel { padding: 8.5px; border-radius: 5px; }
+  .side-panel + .side-panel { margin-top: 7.5px; }
+  .side-title { margin-bottom: 6px; font-size: 9.5px; }
+  .chips { gap: 3px; }
+  .chip { padding: 2.6px 5px; border-radius: 4px; font-size: 7.8px; }
+  .list li { padding: 4px 0; font-size: 10px; }
+  .muted { font-size: 7.5px; }
+  .print-footer {
+    position: absolute;
+    left: 10mm;
+    right: 10mm;
+    bottom: 7mm;
+    display: flex;
+    justify-content: space-between;
+    gap: 8mm;
+    padding-top: 3mm;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 7.8px;
+    line-height: 1.25;
+  }
+  .print-footer strong {
+    color: var(--blue);
+    font-weight: 900;
+  }
+}
+
+@media (max-width: 780px) {
+  .hero, .content, .signal-bar, .qa-stack { grid-template-columns: 1fr; }
+  .hero, .content { padding-left: 22px; padding-right: 22px; }
+  h1 { font-size: 28px; }
+  .job-head { flex-direction: column; gap: 2px; }
+}
+</style>
+<link rel="stylesheet" href="../vendor/fonts/fonts.css" />
+<link rel="stylesheet" href="typography.css" />
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div>
+      <h1>Raphael Castilho Villela</h1>
+      <div class="headline">Analista de QA | Testes funcionais, API e Playwright</div>
+      <div class="micro">Postman, testes de regressão, investigação de defeitos e automação web com JavaScript.</div>
+    </div>
+    <div class="links">
+      <a href="mailto:castilho_raphael@hotmail.com">castilho_raphael@hotmail.com</a>
+      <span>+55 11 98480-6100</span>
+      <span>Ara&ccedil;atuba, SP - Remoto</span>
+      <span>CLT ou PJ - a partir de jan/2027</span>
+      <a href="https://www.linkedin.com/in/raphael-castilho/">LinkedIn</a>
+      <a href="https://github.com/RaphaCastilho">GitHub</a>
+      <a href="https://raphacastilho.github.io/Portfolio_QA/">Portfolio</a>
+    </div>
+  </header>
+
+  <section class="signal-bar" aria-label="Sinais principais">
+    <div class="signal">
+      <strong>API Testing</strong>
+      <span>Postman e REST</span>
+    </div>
+    <div class="signal">
+      <strong>Playwright</strong>
+      <span>JavaScript e testes E2E</span>
+    </div>
+    <div class="signal">
+      <strong>Bugs</strong>
+      <span>Evid&ecirc;ncias acion&aacute;veis</span>
+    </div>
+    <div class="signal">
+      <strong>Remoto</strong>
+      <span>CLT/PJ</span>
+    </div>
+  </section>
+
+  <div class="content">
+    <section class="section">
+      <h2 class="title">Perfil</h2>
+      <p class="summary">Analista de QA com experiência em testes funcionais, regressão, APIs REST e investigação de defeitos. Valido critérios de aceite com Postman, DevTools e Jira, com evidências em inglês. Tenho base em Playwright e JavaScript para testes E2E de interface.</p>
+    </section>
+
+    <div>
+
+      <section class="section">
+        <h2 class="title">Experiência profissional</h2>
+        <article class="job">
+          <div class="job-head">
+            <h3>Autônomo</h3>
+            <span class="period">Jan/2025 - Dez/2026</span>
+          </div>
+          <p class="role">Analista de QA</p>
+          <ul>
+            <li>Validei 230+ cards e registrei 290+ reports de QA (jul–dez/2026), com 30+ rejeições documentadas.</li>
+            <li>Executei testes funcionais, exploratórios, de regressão por release e smoke, validando a interface contra APIs REST no Postman e DevTools.</li>
+            <li>Identifiquei uma divergência entre formulário e API, registrei o defeito no Jira e bloqueei o card até a correção, confirmada no reteste.</li>
+            <li>Registrei evidências em inglês no Jira e alinhei divergências com Produto e Desenvolvimento.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>Brooks</h3>
+            <span class="period">Dez/2018 - Jan/2025</span>
+          </div>
+          <p class="role">Coordenador Operacional</p>
+          <ul>
+            <li>Coordena&ccedil;&atilde;o m&eacute;dia de 10 pessoas em opera&ccedil;&atilde;o de alta press&atilde;o, com organiza&ccedil;&atilde;o de prioridades, padr&otilde;es e qualidade de execu&ccedil;&atilde;o.</li>
+            <li>Cria&ccedil;&atilde;o de checklists, rotinas de valida&ccedil;&atilde;o, controles e melhoria de processos para reduzir falhas e aumentar previsibilidade.</li>
+            <li>Desenvolvimento de compet&ecirc;ncias transfer&iacute;veis para QA: aten&ccedil;&atilde;o a detalhes, comunica&ccedil;&atilde;o objetiva, urg&ecirc;ncia e an&aacute;lise de causa/impacto.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>LINX</h3>
+            <span class="period">2016 - 2018</span>
+          </div>
+          <p class="role">Suporte especializado L4 em sistemas corporativos</p>
+          <ul>
+            <li>Investiga&ccedil;&atilde;o de incidentes e comportamento sist&ecirc;mico em ERP, PDV, fiscal, varejo e integra&ccedil;&otilde;es no ramo food.</li>
+            <li>Reprodu&ccedil;&atilde;o de falhas, an&aacute;lise de logs, coleta de evid&ecirc;ncias, valida&ccedil;&atilde;o de corre&ccedil;&otilde;es e comunica&ccedil;&atilde;o com desenvolvimento.</li>
+            <li>Atua&ccedil;&atilde;o pr&oacute;xima de problemas reais de produ&ccedil;&atilde;o, fortalecendo racioc&iacute;nio de teste, impacto e preven&ccedil;&atilde;o de regress&atilde;o.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <h3>Kairus Tecnologia</h3>
+            <span class="period">2014 - 2016</span>
+          </div>
+          <p class="role">Analista de Opera&ccedil;&otilde;es e Sistemas</p>
+          <ul>
+            <li>Suporte especializado, an&aacute;lise de fluxos de sistema e automa&ccedil;&atilde;o de processos SaaS para melhorar confiabilidade operacional.</li>
+          </ul>
+        </article>
+      </section>
+    </div>
+
+    <aside>
+      <section class="side-panel">
+        <h2 class="side-title">Skills principais</h2>
+        <div class="chips">
+          <span class="chip blue">API Testing</span>
+          <span class="chip blue">Postman</span>
+          <span class="chip blue">Playwright</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Testes funcionais</span>
+          <span class="chip">Regress&atilde;o</span>
+          <span class="chip">Bug report</span>
+          <span class="chip">Jira</span>
+          <span class="chip">DevTools</span>
+          <span class="chip">GitHub Actions</span>
+        </div>
+      </section>
+
+      <section class="side-panel">
+        <h2 class="side-title">Forma&ccedil;&atilde;o e idiomas</h2>
+        <ul class="list">
+          <li>Administra&ccedil;&atilde;o (gradua&ccedil;&atilde;o incompleta)<span class="muted">Faculdade de Mantena - cursado em 2015</span></li>
+          <li>Ingl&ecirc;s<span class="muted">Intermedi&aacute;rio com conversa&ccedil;&atilde;o</span></li>
+          <li>Portugu&ecirc;s<span class="muted">Nativo</span></li>
+        </ul>
+      </section>
+
+      <section class="side-panel">
+        <h2 class="side-title">Cursos</h2>
+        <ul class="list">
+          <li>Acessibilidade com React<span class="muted">Rocketseat - 2025</span></li>
+          <li>Dev Global Starter Pack<span class="muted">Rocketseat - 2025</span></li>
+          <li>Metodologias &Aacute;geis<span class="muted">Rocketseat - 2024</span></li>
+        </ul>
+      </section>
+    </aside>
+
+    <section class="section">
+      <h2 class="title">Stack de entrega QA</h2>
+      <div class="qa-stack">
+        <article class="stack-card">
+          <strong>Testar APIs com consist&ecirc;ncia</strong>
+          <p>Postman, REST, status codes, headers, tokens, payloads, contratos, cen&aacute;rios positivos/negativos e valida&ccedil;&atilde;o de integra&ccedil;&otilde;es.</p>
+        </article>
+        <article class="stack-card">
+          <strong>Base em Playwright</strong>
+          <p>Testes E2E em JavaScript com locators, interações e assertions.</p>
+        </article>
+        <article class="stack-card">
+          <strong>Documentar bugs acion&aacute;veis</strong>
+          <p>Passos, evid&ecirc;ncia, severidade, impacto, esperado/obtido, contexto t&eacute;cnico e comunica&ccedil;&atilde;o objetiva.</p>
+        </article>
+        <article class="stack-card">
+          <strong>Investigar falhas reais</strong>
+          <p>DevTools, logs, Jira, reprodu&ccedil;&atilde;o, leitura de comportamento sist&ecirc;mico e hip&oacute;teses para desenvolvimento.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+  <footer class="print-footer" aria-hidden="true">
+    <span><strong>Raphael Castilho Villela</strong> - Analista de QA | API Testing | Playwright</span>
+    <span>Portfolio_QA - vagas remotas a partir de jan/2027</span>
+  </footer>
+</main>
+</body>
+</html>
