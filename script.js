@@ -166,8 +166,20 @@ const content = {
           ],
         },
         {
+          company: "Autônomo",
+          period: "Ago/2017 — Nov/2018",
+          role: "Suporte Técnico",
+          badges: ["Suporte", "Atendimento", "Diagnóstico"],
+          icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
+          bullets: [
+            "Suporte técnico e atendimento a clientes",
+            "Diagnóstico e reprodução de falhas",
+            "Registro de chamados e soluções",
+          ],
+        },
+        {
           company: "LINX",
-          period: "2016 — 2018",
+          period: "Jun/2016 — Jul/2017",
           role: "Analista de Suporte L4",
           badges: ["Enterprise", "Suporte", "Sistemas", "Logs"],
           icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
@@ -180,8 +192,8 @@ const content = {
         },
         {
           company: "Kairus Tecnologia",
-          period: "2014 — 2016",
-          role: "Analista de Operações e Sistemas",
+          period: "Set/2014 — Mai/2016",
+          role: "Analista de Suporte",
           badges: ["SaaS", "Operações", "Sistemas", "Suporte"],
           icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
           bullets: [
@@ -398,8 +410,20 @@ const content = {
           ],
         },
         {
+          company: "Independent Contractor",
+          period: "Aug/2017 — Nov/2018",
+          role: "Technical Support",
+          badges: ["Support", "Customer Service", "Troubleshooting"],
+          icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
+          bullets: [
+            "Technical support and customer service",
+            "Diagnosed and reproduced failures",
+            "Logged tickets and documented solutions",
+          ],
+        },
+        {
           company: "LINX",
-          period: "2016 — 2018",
+          period: "Jun/2016 — Jul/2017",
           role: "L4 Support Analyst",
           badges: ["Enterprise", "Support", "Systems", "Logs"],
           icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
@@ -412,8 +436,8 @@ const content = {
         },
         {
           company: "Kairus Tecnologia",
-          period: "2014 — 2016",
-          role: "Operations & Systems Analyst",
+          period: "Sep/2014 — May/2016",
+          role: "Support Analyst",
           badges: ["SaaS", "Operations", "Systems", "Support"],
           icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
           bullets: [

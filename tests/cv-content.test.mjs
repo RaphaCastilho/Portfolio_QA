@@ -123,7 +123,10 @@ test("CV timelines match the agreed periods in both languages", () => {
   assert.match(pt, /Brooks\s+Dez\/2018 - Jan\/2025/);
   assert.match(en, /Brooks\s+Dec\/2018 - Jan\/2025/);
   for (const text of [pt, en]) {
-    assert.match(text, /LINX\s+2016 - 2018/);
-    assert.match(text, /Kairus Tecnologia\s+2014 - 2016/);
+    assert.match(text, /LINX\s+Jun\/2016 - Jul\/2017/);
   }
+  assert.match(pt, /Kairus Tecnologia\s+Set\/2014 - Mai\/2016/);
+  assert.match(en, /Kairus Tecnologia\s+Sep\/2014 - May\/2016/);
+  assert.match(pt, /Ago\/2017 - Nov\/2018/);
+  assert.match(en, /Aug\/2017 - Nov\/2018/);
 });

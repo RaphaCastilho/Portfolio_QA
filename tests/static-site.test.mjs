@@ -103,7 +103,7 @@ test("portfolio highlights one Playwright example inside the home", () => {
 });
 
 test("portfolio timeline matches the Portuguese and English CVs", () => {
-  for (const period of ["Jan/2025 — Dez/2026", "Dez/2018 — Jan/2025", "2016 — 2018", "2014 — 2016"]) {
+  for (const period of ["Jan/2025 — Dez/2026", "Dez/2018 — Jan/2025", "Ago/2017 — Nov/2018", "Jun/2016 — Jul/2017", "Set/2014 — Mai/2016"]) {
     assert.ok(html.includes(period), `missing PT period in HTML: ${period}`);
     assert.ok(script.includes(`period: "${period}"`), `missing PT period in JS: ${period}`);
   }
