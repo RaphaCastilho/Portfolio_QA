@@ -40,7 +40,7 @@ qa-lab/results/latest.json  Resumo de evidências exibido na seção "Automaçã
 docs/                       Este guia
 ```
 
-Arquivos locais de apoio como `.vscode/`, `imgs/`, `.claude/`, `.superpowers/`, relatórios
+Arquivos locais de apoio como `.vscode/`, `imgs/`, `.superpowers/`, relatórios
 Playwright brutos e rascunhos de CV ficam no `.gitignore`. Eles podem existir na máquina local,
 mas não fazem parte da entrega pública do Portfolio.
 
