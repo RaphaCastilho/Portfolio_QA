@@ -146,7 +146,7 @@ const content = {
           badges: ["Testes funcionais", "API Testing", "Postman", "Jira"],
           icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>',
           bullets: [
-            "Validei 230+ cards e registrei 290+ reports de QA (jul–dez/2026), com 30+ rejeições documentadas.",
+            "No último semestre (jul–dez/2026), validei 230+ cards e registrei 290+ reports de QA, com 30+ rejeições documentadas.",
             "Executei testes funcionais, exploratórios, de regressão por release e smoke, validando a interface contra APIs REST no Postman e DevTools.",
             "Identifiquei uma divergência entre formulário e API, registrei o defeito no Jira e bloqueei o card até a correção, confirmada no reteste.",
             "Registrei evidências em inglês no Jira e alinhei divergências com Produto e Desenvolvimento.",
@@ -390,7 +390,7 @@ const content = {
           badges: ["Functional Testing", "API Testing", "Postman", "Jira"],
           icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>',
           bullets: [
-            "Validated 230+ tickets and filed 290+ QA reports (Jul–Dec 2026), including 30+ documented rejections.",
+            "In the last six months (Jul–Dec 2026), I validated 230+ tickets and filed 290+ QA reports, including 30+ documented rejections.",
             "Ran functional, exploratory, release regression, and smoke tests, validating the UI against REST APIs in Postman and DevTools.",
             "Identified a mismatch between a form and the API, reported the defect in Jira, and blocked the ticket until the fix, confirmed on retest.",
             "Documented evidence in English in Jira and discussed discrepancies with Product and Engineering.",
